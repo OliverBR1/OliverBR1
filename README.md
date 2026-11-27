@@ -32,7 +32,7 @@ public class Developer {
 
     private final String name = "Bruno Oliveira";
     private final String role = "Java Developer";
-    private final String[] levels = { "Júnior"};
+    private final String[] levels = { "Júnior/Pleno"};
     private final String[] focus = { "Microsserviços", "APIs RESTful", "Cloud AWS" };
     private final boolean openToWork = true;
 
@@ -91,7 +91,7 @@ public class Developer {
 
 ## 📫 Vamos conversar?
 
-🟢 **Estou disponível para oportunidades como Desenvolvedor Java Júnior!**
+🟢 **Estou disponível para oportunidades como Desenvolvedor Java Júnior/Pleno!**
 
 Se você tem uma vaga que combine com meu perfil ou quer bater um papo sobre tecnologia, fique à vontade para entrar em contato. Respondo rápido! 😄
 

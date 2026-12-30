@@ -1,104 +1,45 @@
-<div align="center">
+# Olá, eu sou o Bruno 👋
 
-```
- ██╗ █████╗ ██╗   ██╗ █████╗     ██████╗ ███████╗██╗   ██╗
- ██║██╔══██╗██║   ██║██╔══██╗    ██╔══██╗██╔════╝██║   ██║
- ██║███████║██║   ██║███████║    ██║  ██║█████╗  ██║   ██║
-██╗██║  ██║╚██╗ ██╔╝██╔══██║    ██║  ██║██╔══╝  ╚██╗ ██╔╝
-╚═╝██║  ██║ ╚████╔╝ ██║  ██║    ██████╔╝███████╗ ╚████╔╝ 
-╚═╝╚═╝  ╚═╝  ╚═══╝  ╚═╝  ╚═╝    ╚═════╝ ╚══════╝  ╚═══╝  
-```
+**Desenvolvedor Java** em São Paulo. Construo APIs e microsserviços com Spring Boot, mensageria e AWS, e também faço o front-end em Angular quando o projeto pede.
 
-### ☕ Java Developer · Microsserviços · Cloud · APIs RESTful
+🟢 **Aberto a oportunidades como Desenvolvedor Java Júnior/Pleno.**
 
-<br/>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Bruno_Oliveira-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/bruno-oliveira-ab03461a4/)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/seu-perfil)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/seu-usuario)
+## 🏦 Projeto em destaque: [MyBank](https://github.com/OliverBR1/mybank)
 
-</div>
+[![CI](https://github.com/OliverBR1/mybank/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/OliverBR1/mybank/actions/workflows/ci.yml)
 
----
+Banco digital de estudo, com dinheiro fictício: cadastro, login, transferências, extrato e aviso por e-mail.
 
-## 👨‍💻 Sobre mim
+- **Transferências seguras:** saldos, lançamentos e evento são gravados na mesma transação. Uma chave de idempotência impede que um clique duplo mova o dinheiro duas vezes.
+- **Eventos que não se perdem:** o padrão Outbox publica no SNS, que entrega por SQS, com fila de mensagens mortas (DLQ) para as falhas.
+- **Login fora do navegador:** o gateway guarda os tokens do Keycloak em sessões no Redis, e o JavaScript da página nunca os vê.
+- **Arquitetura hexagonal** verificada por testes com ArchUnit, e integração testada com Testcontainers.
 
-Desenvolvedor focado em construir **sistemas escaláveis** com Java. Trabalho com arquitetura de microsserviços, integração de APIs RESTful e serviços de nuvem, buscando sempre escrever código limpo e de fácil manutenção.
+`Java 21` `Spring Boot` `Spring Cloud Gateway` `Angular` `PostgreSQL` `Redis` `Keycloak` `AWS Lambda, SNS e SQS (emulados localmente)` `Terraform` `GitHub Actions`
 
-> 🚀 **Disponível para novas oportunidades!**
-> Estou em busca de vagas como **Desenvolvedor Java Júnior**, em times que valorizem boas práticas de engenharia, colaboração e crescimento técnico. Quero contribuir com **soluções escaláveis** e continuar evoluindo em um ambiente desafiador.
+## 📌 Outros projetos
 
-```java
-public class Developer {
+| Projeto | O que mostra | Tecnologias |
+|---|---|---|
+| [Order-Service](https://github.com/OliverBR1/Order-Service) | Pedidos processados por eventos, com novas tentativas automáticas, limite de requisições e métricas | Kafka, Kafka Streams, PostgreSQL, Prometheus |
+| [safenotes](https://github.com/OliverBR1/safenotes) | Autenticação JWT com refresh token rotativo: reusar um token antigo derruba a sessão | Spring Security, OAuth2, PostgreSQL |
+| [ticketflow-keycloak](https://github.com/OliverBR1/ticketflow-keycloak) | API de chamados em que cada pessoa só faz o que os scopes do seu token permitem | Keycloak, OpenID Connect, PostgreSQL |
+| [rag-spring-ai](https://github.com/OliverBR1/rag-spring-ai) | Recomendação de passeios com IA, a partir do catálogo e do histórico do cliente (RAG) | Spring AI, Gemini, pgvector |
+| [orderworkerms](https://github.com/OliverBR1/orderworkerms) | Consumidor de filas testado de ponta a ponta em contêineres | SQS, LocalStack, Testcontainers |
 
-    private final String name = "Bruno Oliveira";
-    private final String role = "Java Developer";
-    private final String[] levels = { "Júnior/Pleno"};
-    private final String[] focus = { "Microsserviços", "APIs RESTful", "Cloud AWS" };
-    private final boolean openToWork = true;
+## 🛠️ Tecnologias
 
-    public String getGoal() {
-        return "Construir software escalável e de alto impacto.";
-    }
-}
-```
+| Área | Ferramentas |
+|---|---|
+| **Back-end** | Java, Spring Boot, Spring Security, Spring Data JPA, Spring Cloud |
+| **Mensageria** | Kafka, RabbitMQ, SQS, SNS |
+| **Bancos de dados** | PostgreSQL, MySQL, MongoDB, Redis |
+| **Cloud e DevOps** | AWS (EC2, S3, Lambda), Docker, Terraform, GitHub Actions, Jenkins |
+| **Testes** | JUnit, Mockito, Testcontainers, ArchUnit |
+| **Front-end** | Angular, TypeScript |
 
----
+## 📫 Contato
 
-## 🛠️ Stack Técnica
-
-### Back-end
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-
-### Front-end
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-
-### Mensageria & Cloud
-![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-
-### Banco de Dados
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-
-### DevOps & Ferramentas
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-
----
-
-## 🎯 Competências
-
-| Área | Tecnologias |
-|------|-------------|
-| 🏗️ Arquitetura | Microsserviços, APIs RESTful, Event-Driven |
-| ☁️ Cloud | AWS (EC2, S3, SNS, SQS) |
-| 📨 Mensageria | Kafka, RabbitMQ |
-| 🗄️ Banco de Dados | PostgreSQL, MySQL, MongoDB, Redis |
-| 🔄 CI/CD | Jenkins, GitHub Actions, Docker |
-| ✅ Qualidade | JUnit, Mockito, TDD |
-| 📋 Metodologias | Scrum, Kanban |
-
----
-
-## 📫 Vamos conversar?
-
-🟢 **Estou disponível para oportunidades como Desenvolvedor Java Júnior/Pleno!**
-
-Se você tem uma vaga que combine com meu perfil ou quer bater um papo sobre tecnologia, fique à vontade para entrar em contato. Respondo rápido! 😄
-
-<div align="center">
-
-**💼 [linkedin.com/in/seu-perfil](https://www.linkedin.com/in/bruno-oliveira-ab03461a4/)**
-
-<br/>
-
-</div>
+Tem uma vaga ou quer conversar sobre tecnologia? Me chame no [LinkedIn](https://www.linkedin.com/in/bruno-oliveira-ab03461a4/).

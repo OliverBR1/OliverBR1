@@ -1,6 +1,6 @@
 # Olá, eu sou o Bruno 👋
 
-**Desenvolvedor Java** em São Paulo. Construo APIs e microsserviços com Spring Boot, mensageria e AWS, e também faço o front-end em Angular quando o projeto pede.
+**Desenvolvedor Java** em São Paulo. Crio sistemas de ponta a ponta: microsserviços em Spring Boot, integração por eventos com Kafka e AWS, e interfaces em **Angular**.
 
 🟢 **Aberto a oportunidades como Desenvolvedor Java Júnior/Pleno.**
 
